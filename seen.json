@@ -35,5 +35,8 @@
 "at://did:plc:kqfemlwlb2eofb7dzm6t4xug/app.bsky.feed.post/3n4trbp3g2524",
 "at://did:plc:kqfemlwlb2eofb7dzm6t4xug/app.bsky.feed.post/3n4vvrmpuk72d",
 "at://did:plc:kqfemlwlb2eofb7dzm6t4xug/app.bsky.feed.post/3n5bcvyi6gb23"
-]
+],
+"fails": {
+"at://did:plc:kqfemlwlb2eofb7dzm6t4xug/app.bsky.feed.post/3n5cbcnydyi2k": 1
+}
 }
